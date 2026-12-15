@@ -88,8 +88,8 @@ const credentials = JSON.parse(readText('configuration/credentials.json'));
 const pageStyles = readText('styles/page.css');
 const narrativeSystem = readText('prompts/narrative.md').split('```')[1].trim();
 // "Not listed" (decided 19 and 21 Sep): a device or platform our evaluation did not cover gets no pre-fill, never a wrong one.
-const devices = [...new Set(csvRows('data/evaluation-devices.csv').map((row) => row.device)), 'Not listed'];
-const platforms = [...new Set(csvRows('data/evaluation-platforms.csv').map((row) => row.platform)), 'Not listed'];
+const devices = [...new Set(csvRows('data/devices.csv').map((row) => row.device)), 'Not listed'];
+const platforms = [...new Set(csvRows('data/platforms.csv').map((row) => row.platform)), 'Not listed'];
 
 function workflowBuilder(workflowName) {
   const nodes = [];
@@ -309,8 +309,8 @@ function seedWorkflow() {
   builder.linkNodes(plan, valid);
   const skip = builder.addNode('Report already seeded', 'n8n-nodes-base.respondToWebhook', 1.1, { respondWith: 'json', responseBody: '={{ { seeded: false, reason: "Evaluation tables already hold data", existingCount: $json.existingCount } }}', options: {} });
   builder.linkNodes(valid, skip, 1);
-  const deviceRows = csvRows('data/evaluation-devices.csv').map((row) => ({ ...row, score: Number(row.score) }));
-  const platformRows = csvRows('data/evaluation-platforms.csv').map((row) => ({ ...row, thesisTable: Number(row.thesisTable), score: Number(row.score) }));
+  const deviceRows = csvRows('data/devices.csv').map((row) => ({ ...row, score: Number(row.score) }));
+  const platformRows = csvRows('data/platforms.csv').map((row) => ({ ...row, thesisTable: Number(row.thesisTable), score: Number(row.score) }));
   const deviceNode = builder.addNode('Device rows', 'n8n-nodes-base.code', 2, { jsCode: 'return ' + JSON.stringify(deviceRows) + '.map((row) => ({ json: row }));' });
   const insertDevices = insertNode(builder, 'Insert devices', tables.evaluationDevices);
   const platformNode = builder.addNode('Platform rows', 'n8n-nodes-base.code', 2, { jsCode: 'return ' + JSON.stringify(platformRows) + '.map((row) => ({ json: row }));' });

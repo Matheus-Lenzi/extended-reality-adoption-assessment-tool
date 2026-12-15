@@ -1,0 +1,223 @@
+device,characteristic,criterion,score
+Meta Quest 3,Performance & Technical,Optics,4
+Samsung Galaxy XR,Performance & Technical,Optics,4
+Pico 4,Performance & Technical,Optics,4
+HTC Vive Focus 3,Performance & Technical,Optics,2
+Apple Vision Pro,Performance & Technical,Optics,4
+Microsoft HoloLens 2,Performance & Technical,Optics,5
+Meta Quest 3,Performance & Technical,Refresh Rate,5
+Samsung Galaxy XR,Performance & Technical,Refresh Rate,4
+Pico 4,Performance & Technical,Refresh Rate,4
+HTC Vive Focus 3,Performance & Technical,Refresh Rate,4
+Apple Vision Pro,Performance & Technical,Refresh Rate,5
+Microsoft HoloLens 2,Performance & Technical,Refresh Rate,2
+Meta Quest 3,Performance & Technical,Average Pixel Density,3
+Samsung Galaxy XR,Performance & Technical,Average Pixel Density,5
+Pico 4,Performance & Technical,Average Pixel Density,3
+HTC Vive Focus 3,Performance & Technical,Average Pixel Density,4
+Apple Vision Pro,Performance & Technical,Average Pixel Density,3
+Microsoft HoloLens 2,Performance & Technical,Average Pixel Density,3
+Meta Quest 3,Performance & Technical,Chipset,4
+Samsung Galaxy XR,Performance & Technical,Chipset,5
+Pico 4,Performance & Technical,Chipset,3
+HTC Vive Focus 3,Performance & Technical,Chipset,3
+Apple Vision Pro,Performance & Technical,Chipset,5
+Microsoft HoloLens 2,Performance & Technical,Chipset,2
+Meta Quest 3,Performance & Technical,CPU,4
+Samsung Galaxy XR,Performance & Technical,CPU,5
+Pico 4,Performance & Technical,CPU,3
+HTC Vive Focus 3,Performance & Technical,CPU,3
+Apple Vision Pro,Performance & Technical,CPU,5
+Microsoft HoloLens 2,Performance & Technical,CPU,2
+Meta Quest 3,Performance & Technical,GPU,5
+Samsung Galaxy XR,Performance & Technical,GPU,5
+Pico 4,Performance & Technical,GPU,3
+HTC Vive Focus 3,Performance & Technical,GPU,3
+Apple Vision Pro,Performance & Technical,GPU,5
+Microsoft HoloLens 2,Performance & Technical,GPU,2
+Meta Quest 3,Performance & Technical,Memory,3
+Samsung Galaxy XR,Performance & Technical,Memory,5
+Pico 4,Performance & Technical,Memory,3
+HTC Vive Focus 3,Performance & Technical,Memory,4
+Apple Vision Pro,Performance & Technical,Memory,5
+Microsoft HoloLens 2,Performance & Technical,Memory,1
+Meta Quest 3,Comfort and Ergonomics,Ocularity,5
+Samsung Galaxy XR,Comfort and Ergonomics,Ocularity,5
+Pico 4,Comfort and Ergonomics,Ocularity,5
+HTC Vive Focus 3,Comfort and Ergonomics,Ocularity,5
+Apple Vision Pro,Comfort and Ergonomics,Ocularity,5
+Microsoft HoloLens 2,Comfort and Ergonomics,Ocularity,5
+Meta Quest 3,Comfort and Ergonomics,Adjustable Diopter,4
+Samsung Galaxy XR,Comfort and Ergonomics,Adjustable Diopter,4
+Pico 4,Comfort and Ergonomics,Adjustable Diopter,3
+HTC Vive Focus 3,Comfort and Ergonomics,Adjustable Diopter,1
+Apple Vision Pro,Comfort and Ergonomics,Adjustable Diopter,4
+Microsoft HoloLens 2,Comfort and Ergonomics,Adjustable Diopter,1
+Meta Quest 3,Comfort and Ergonomics,Weight,4
+Samsung Galaxy XR,Comfort and Ergonomics,Weight,4
+Pico 4,Comfort and Ergonomics,Weight,4
+HTC Vive Focus 3,Comfort and Ergonomics,Weight,2
+Apple Vision Pro,Comfort and Ergonomics,Weight,2
+Microsoft HoloLens 2,Comfort and Ergonomics,Weight,4
+Meta Quest 3,Comfort and Ergonomics,Material,3
+Samsung Galaxy XR,Comfort and Ergonomics,Material,3
+Pico 4,Comfort and Ergonomics,Material,3
+HTC Vive Focus 3,Comfort and Ergonomics,Material,4
+Apple Vision Pro,Comfort and Ergonomics,Material,5
+Microsoft HoloLens 2,Comfort and Ergonomics,Material,3
+Meta Quest 3,Comfort and Ergonomics,Headstrap,2
+Samsung Galaxy XR,Comfort and Ergonomics,Headstrap,4
+Pico 4,Comfort and Ergonomics,Headstrap,4
+HTC Vive Focus 3,Comfort and Ergonomics,Headstrap,4
+Apple Vision Pro,Comfort and Ergonomics,Headstrap,5
+Microsoft HoloLens 2,Comfort and Ergonomics,Headstrap,4
+Meta Quest 3,Interaction and Input,Eye Tracking,1
+Samsung Galaxy XR,Interaction and Input,Eye Tracking,5
+Pico 4,Interaction and Input,Eye Tracking,1
+HTC Vive Focus 3,Interaction and Input,Eye Tracking,1
+Apple Vision Pro,Interaction and Input,Eye Tracking,5
+Microsoft HoloLens 2,Interaction and Input,Eye Tracking,5
+Meta Quest 3,Interaction and Input,Hand Tracking,5
+Samsung Galaxy XR,Interaction and Input,Hand Tracking,5
+Pico 4,Interaction and Input,Hand Tracking,5
+HTC Vive Focus 3,Interaction and Input,Hand Tracking,5
+Apple Vision Pro,Interaction and Input,Hand Tracking,5
+Microsoft HoloLens 2,Interaction and Input,Hand Tracking,5
+Meta Quest 3,Interaction and Input,Body Tracking,5
+Samsung Galaxy XR,Interaction and Input,Body Tracking,1
+Pico 4,Interaction and Input,Body Tracking,5
+HTC Vive Focus 3,Interaction and Input,Body Tracking,1
+Apple Vision Pro,Interaction and Input,Body Tracking,1
+Microsoft HoloLens 2,Interaction and Input,Body Tracking,1
+Meta Quest 3,Interaction and Input,Input Methods,5
+Samsung Galaxy XR,Interaction and Input,Input Methods,5
+Pico 4,Interaction and Input,Input Methods,4
+HTC Vive Focus 3,Interaction and Input,Input Methods,5
+Apple Vision Pro,Interaction and Input,Input Methods,1
+Microsoft HoloLens 2,Interaction and Input,Input Methods,1
+Meta Quest 3,Interaction and Input,Controllers,5
+Samsung Galaxy XR,Interaction and Input,Controllers,4
+Pico 4,Interaction and Input,Controllers,4
+HTC Vive Focus 3,Interaction and Input,Controllers,4
+Apple Vision Pro,Interaction and Input,Controllers,1
+Microsoft HoloLens 2,Interaction and Input,Controllers,1
+Meta Quest 3,Display and Visual Perception,Display Type,4
+Samsung Galaxy XR,Display and Visual Perception,Display Type,5
+Pico 4,Display and Visual Perception,Display Type,4
+HTC Vive Focus 3,Display and Visual Perception,Display Type,4
+Apple Vision Pro,Display and Visual Perception,Display Type,5
+Microsoft HoloLens 2,Display and Visual Perception,Display Type,5
+Meta Quest 3,Display and Visual Perception,Resolution,3
+Samsung Galaxy XR,Display and Visual Perception,Resolution,5
+Pico 4,Display and Visual Perception,Resolution,3
+HTC Vive Focus 3,Display and Visual Perception,Resolution,4
+Apple Vision Pro,Display and Visual Perception,Resolution,5
+Microsoft HoloLens 2,Display and Visual Perception,Resolution,1
+Meta Quest 3,Display and Visual Perception,Subpixel Layout,5
+Samsung Galaxy XR,Display and Visual Perception,Subpixel Layout,3
+Pico 4,Display and Visual Perception,Subpixel Layout,5
+HTC Vive Focus 3,Display and Visual Perception,Subpixel Layout,5
+Apple Vision Pro,Display and Visual Perception,Subpixel Layout,5
+Microsoft HoloLens 2,Display and Visual Perception,Subpixel Layout,3
+Meta Quest 3,Display and Visual Perception,Visible FoV,4
+Samsung Galaxy XR,Display and Visual Perception,Visible FoV,4
+Pico 4,Display and Visual Perception,Visible FoV,4
+HTC Vive Focus 3,Display and Visual Perception,Visible FoV,5
+Apple Vision Pro,Display and Visual Perception,Visible FoV,4
+Microsoft HoloLens 2,Display and Visual Perception,Visible FoV,1
+Meta Quest 3,Display and Visual Perception,Binocular Overlap,3
+Samsung Galaxy XR,Display and Visual Perception,Binocular Overlap,3
+Pico 4,Display and Visual Perception,Binocular Overlap,5
+HTC Vive Focus 3,Display and Visual Perception,Binocular Overlap,3
+Apple Vision Pro,Display and Visual Perception,Binocular Overlap,2
+Microsoft HoloLens 2,Display and Visual Perception,Binocular Overlap,3
+Meta Quest 3,Display and Visual Perception,Rendered FoV,4
+Samsung Galaxy XR,Display and Visual Perception,Rendered FoV,4
+Pico 4,Display and Visual Perception,Rendered FoV,4
+HTC Vive Focus 3,Display and Visual Perception,Rendered FoV,5
+Apple Vision Pro,Display and Visual Perception,Rendered FoV,3
+Microsoft HoloLens 2,Display and Visual Perception,Rendered FoV,3
+Meta Quest 3,Mobility and Deployment,Wired Video,4
+Samsung Galaxy XR,Mobility and Deployment,Wired Video,1
+Pico 4,Mobility and Deployment,Wired Video,4
+HTC Vive Focus 3,Mobility and Deployment,Wired Video,5
+Apple Vision Pro,Mobility and Deployment,Wired Video,1
+Microsoft HoloLens 2,Mobility and Deployment,Wired Video,1
+Meta Quest 3,Mobility and Deployment,Battery Life,3
+Samsung Galaxy XR,Mobility and Deployment,Battery Life,3
+Pico 4,Mobility and Deployment,Battery Life,5
+HTC Vive Focus 3,Mobility and Deployment,Battery Life,3
+Apple Vision Pro,Mobility and Deployment,Battery Life,3
+Microsoft HoloLens 2,Mobility and Deployment,Battery Life,5
+Meta Quest 3,Mobility and Deployment,Charge Time,3
+Samsung Galaxy XR,Mobility and Deployment,Charge Time,3
+Pico 4,Mobility and Deployment,Charge Time,3
+HTC Vive Focus 3,Mobility and Deployment,Charge Time,5
+Apple Vision Pro,Mobility and Deployment,Charge Time,4
+Microsoft HoloLens 2,Mobility and Deployment,Charge Time,3
+Meta Quest 3,Mobility and Deployment,Storage,4
+Samsung Galaxy XR,Mobility and Deployment,Storage,3
+Pico 4,Mobility and Deployment,Storage,4
+HTC Vive Focus 3,Mobility and Deployment,Storage,3
+Apple Vision Pro,Mobility and Deployment,Storage,5
+Microsoft HoloLens 2,Mobility and Deployment,Storage,2
+Meta Quest 3,Mobility and Deployment,Wireless Video,5
+Samsung Galaxy XR,Mobility and Deployment,Wireless Video,4
+Pico 4,Mobility and Deployment,Wireless Video,4
+HTC Vive Focus 3,Mobility and Deployment,Wireless Video,4
+Apple Vision Pro,Mobility and Deployment,Wireless Video,3
+Microsoft HoloLens 2,Mobility and Deployment,Wireless Video,1
+Meta Quest 3,Integration and Compatibility,Platform,4
+Samsung Galaxy XR,Integration and Compatibility,Platform,5
+Pico 4,Integration and Compatibility,Platform,4
+HTC Vive Focus 3,Integration and Compatibility,Platform,4
+Apple Vision Pro,Integration and Compatibility,Platform,2
+Microsoft HoloLens 2,Integration and Compatibility,Platform,1
+Meta Quest 3,Integration and Compatibility,Ports,4
+Samsung Galaxy XR,Integration and Compatibility,Ports,4
+Pico 4,Integration and Compatibility,Ports,4
+HTC Vive Focus 3,Integration and Compatibility,Ports,5
+Apple Vision Pro,Integration and Compatibility,Ports,4
+Microsoft HoloLens 2,Integration and Compatibility,Ports,4
+Meta Quest 3,Integration and Compatibility,WiFi,4
+Samsung Galaxy XR,Integration and Compatibility,WiFi,5
+Pico 4,Integration and Compatibility,WiFi,3
+HTC Vive Focus 3,Integration and Compatibility,WiFi,4
+Apple Vision Pro,Integration and Compatibility,WiFi,3
+Microsoft HoloLens 2,Integration and Compatibility,WiFi,2
+Meta Quest 3,Integration and Compatibility,Bluetooth,3
+Samsung Galaxy XR,Integration and Compatibility,Bluetooth,5
+Pico 4,Integration and Compatibility,Bluetooth,3
+HTC Vive Focus 3,Integration and Compatibility,Bluetooth,4
+Apple Vision Pro,Integration and Compatibility,Bluetooth,5
+Microsoft HoloLens 2,Integration and Compatibility,Bluetooth,3
+Meta Quest 3,Integration and Compatibility,Operating System,5
+Samsung Galaxy XR,Integration and Compatibility,Operating System,5
+Pico 4,Integration and Compatibility,Operating System,4
+HTC Vive Focus 3,Integration and Compatibility,Operating System,5
+Apple Vision Pro,Integration and Compatibility,Operating System,2
+Microsoft HoloLens 2,Integration and Compatibility,Operating System,3
+Meta Quest 3,Reliability and Tracking,Tracking Type,4
+Samsung Galaxy XR,Reliability and Tracking,Tracking Type,5
+Pico 4,Reliability and Tracking,Tracking Type,3
+HTC Vive Focus 3,Reliability and Tracking,Tracking Type,4
+Apple Vision Pro,Reliability and Tracking,Tracking Type,5
+Microsoft HoloLens 2,Reliability and Tracking,Tracking Type,4
+Meta Quest 3,Safety and Industrial Suitability,Passthrough,5
+Samsung Galaxy XR,Safety and Industrial Suitability,Passthrough,4
+Pico 4,Safety and Industrial Suitability,Passthrough,4
+HTC Vive Focus 3,Safety and Industrial Suitability,Passthrough,5
+Apple Vision Pro,Safety and Industrial Suitability,Passthrough,4
+Microsoft HoloLens 2,Safety and Industrial Suitability,Passthrough,3
+Meta Quest 3,Safety and Industrial Suitability,Face Tracking,1
+Samsung Galaxy XR,Safety and Industrial Suitability,Face Tracking,1
+Pico 4,Safety and Industrial Suitability,Face Tracking,1
+HTC Vive Focus 3,Safety and Industrial Suitability,Face Tracking,1
+Apple Vision Pro,Safety and Industrial Suitability,Face Tracking,5
+Microsoft HoloLens 2,Safety and Industrial Suitability,Face Tracking,1
+Meta Quest 3,Retail Price,Retail Price,5
+Samsung Galaxy XR,Retail Price,Retail Price,3
+Pico 4,Retail Price,Retail Price,5
+HTC Vive Focus 3,Retail Price,Retail Price,4
+Apple Vision Pro,Retail Price,Retail Price,1
+Microsoft HoloLens 2,Retail Price,Retail Price,2
