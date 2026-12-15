@@ -1,0 +1,137 @@
+thesisTable,platform,confidenceTier,characteristic,score
+6,CampfireXR,A,Functional Suitability,3.896
+6,CampfireXR,A,Performance Efficiency,3.745
+6,CampfireXR,A,Compatibility,3.937
+6,CampfireXR,A,Usability,3.191
+6,CampfireXR,A,Reliability,3.315
+6,CampfireXR,A,Portability/Deployability,4.865
+6,CampfireXR,A,Security,3.515
+6,CampfireXR,A,Maintainability,3.662
+7,JigSpace,B,Functional Suitability,3.898
+7,JigSpace,B,Performance Efficiency,3.741
+7,JigSpace,B,Compatibility,3.711
+7,JigSpace,B,Usability,3.823
+7,JigSpace,B,Reliability,3.525
+7,JigSpace,B,Security,4.515
+7,JigSpace,B,Portability/Deployability,3.693
+7,JigSpace,B,Maintainability,3.662
+8,ShapesXR,C,Functional Suitability,3.594
+8,ShapesXR,C,Performance Efficiency,3.921
+8,ShapesXR,C,Compatibility,3.218
+8,ShapesXR,C,Usability,4.100
+8,ShapesXR,C,Reliability,3.384
+8,ShapesXR,C,Security,3.860
+8,ShapesXR,C,Portability/Deployability,3.611
+8,ShapesXR,C,Maintainability,4.108
+9,Taqtile Manifest,A,Functional Suitability,3.898
+9,Taqtile Manifest,A,Performance Efficiency,3.730
+9,Taqtile Manifest,A,Compatibility,3.162
+9,Taqtile Manifest,A,Usability,3.967
+9,Taqtile Manifest,A,Reliability,3.538
+9,Taqtile Manifest,A,Security,4.541
+9,Taqtile Manifest,A,Portability/Deployability,4.200
+9,Taqtile Manifest,A,Maintainability,3.794
+10,VuseXR,A,Functional Suitability,3.898
+10,VuseXR,A,Performance Efficiency,3.730
+10,VuseXR,A,Compatibility,3.162
+10,VuseXR,A,Usability,3.967
+10,VuseXR,A,Reliability,3.538
+10,VuseXR,A,Security,4.541
+10,VuseXR,A,Portability/Deployability,4.200
+10,VuseXR,A,Maintainability,3.794
+11,Microsoft 365 Guides,A,Functional Suitability,3.670
+11,Microsoft 365 Guides,A,Performance Efficiency,3.178
+11,Microsoft 365 Guides,A,Compatibility,2.247
+11,Microsoft 365 Guides,A,Usability,4.047
+11,Microsoft 365 Guides,A,Reliability,3.501
+11,Microsoft 365 Guides,A,Security,2.791
+11,Microsoft 365 Guides,A,Portability/Deployability,3.878
+11,Microsoft 365 Guides,A,Maintainability,4.052
+12,Frontline.io,C,Functional Suitability,3.665
+12,Frontline.io,C,Performance Efficiency,3.899
+12,Frontline.io,C,Compatibility,3.421
+12,Frontline.io,C,Usability,3.986
+12,Frontline.io,C,Reliability,3.749
+12,Frontline.io,C,Security,3.841
+12,Frontline.io,C,Portability/Deployability,4.861
+12,Frontline.io,C,Maintainability,3.749
+13,Halocline,B,Functional Suitability,3.102
+13,Halocline,B,Performance Efficiency,4.045
+13,Halocline,B,Compatibility,3.589
+13,Halocline,B,Usability,3.798
+13,Halocline,B,Reliability,3.798
+13,Halocline,B,Security,3.330
+13,Halocline,B,Portability/Deployability,4.136
+13,Halocline,B,Maintainability,3.750
+14,emaPD/emaWD,C,Functional Suitability,2.867
+14,emaPD/emaWD,C,Performance Efficiency,3.834
+14,emaPD/emaWD,C,Compatibility,3.611
+14,emaPD/emaWD,C,Usability,3.526
+14,emaPD/emaWD,C,Reliability,3.556
+14,emaPD/emaWD,C,Security,2.980
+14,emaPD/emaWD,C,Portability/Deployability,4.581
+14,emaPD/emaWD,C,Maintainability,3.308
+15,Arkio,C,Functional Suitability,4.373
+15,Arkio,C,Performance Efficiency,3.331
+15,Arkio,C,Compatibility,4.640
+15,Arkio,C,Usability,3.318
+15,Arkio,C,Reliability,2.894
+15,Arkio,C,Security,4.910
+15,Arkio,C,Maintainability,3.789
+15,Arkio,C,Portability/Deployability,3.887
+16,Gravity Sketch,C,Functional Suitability,3.773
+16,Gravity Sketch,C,Performance Efficiency,4.090
+16,Gravity Sketch,C,Compatibility,3.703
+16,Gravity Sketch,C,Usability,3.772
+16,Gravity Sketch,C,Reliability,3.594
+16,Gravity Sketch,C,Security,4.210
+16,Gravity Sketch,C,Maintainability,3.828
+16,Gravity Sketch,C,Portability/Deployability,3.905
+17,Meta Horizon Workroom,C,Functional Suitability,3.328
+17,Meta Horizon Workroom,C,Performance Efficiency,3.363
+17,Meta Horizon Workroom,C,Compatibility,2.597
+17,Meta Horizon Workroom,C,Usability,3.399
+17,Meta Horizon Workroom,C,Reliability,3.673
+17,Meta Horizon Workroom,C,Security,3.356
+17,Meta Horizon Workroom,C,Maintainability,3.146
+17,Meta Horizon Workroom,C,Portability/Deployability,4.359
+18,Arthur,C,Functional Suitability,2.879
+18,Arthur,C,Performance Efficiency,3.531
+18,Arthur,C,Compatibility,3.071
+18,Arthur,C,Usability,3.573
+18,Arthur,C,Reliability,3.005
+18,Arthur,C,Security,3.706
+18,Arthur,C,Maintainability,3.885
+18,Arthur,C,Portability/Deployability,3.659
+19,Raum,C,Functional Suitability,2.893
+19,Raum,C,Performance Efficiency,3.169
+19,Raum,C,Compatibility,2.608
+19,Raum,C,Usability,2.862
+19,Raum,C,Reliability,2.973
+19,Raum,C,Security,3.006
+19,Raum,C,Maintainability,2.701
+19,Raum,C,Portability/Deployability,3.419
+20,TÜV SÜD Training,C,Functional Suitability,2.744
+20,TÜV SÜD Training,C,Performance Efficiency,2.794
+20,TÜV SÜD Training,C,Compatibility,2.845
+20,TÜV SÜD Training,C,Usability,3.469
+20,TÜV SÜD Training,C,Reliability,3.673
+20,TÜV SÜD Training,C,Security,3.356
+20,TÜV SÜD Training,C,Maintainability,4.801
+20,TÜV SÜD Training,C,Portability/Deployability,3.401
+21,Virtual Speech,B,Functional Suitability,2.557
+21,Virtual Speech,B,Performance Efficiency,2.790
+21,Virtual Speech,B,Compatibility,2.540
+21,Virtual Speech,B,Usability,3.648
+21,Virtual Speech,B,Reliability,3.579
+21,Virtual Speech,B,Security,3.813
+21,Virtual Speech,B,Maintainability,4.233
+21,Virtual Speech,B,Portability/Deployability,4.055
+22,Possibl,B,Functional Suitability,3.075
+22,Possibl,B,Performance Efficiency,3.359
+22,Possibl,B,Compatibility,2.766
+22,Possibl,B,Usability,3.327
+22,Possibl,B,Reliability,3.789
+22,Possibl,B,Security,3.113
+22,Possibl,B,Maintainability,4.460
+22,Possibl,B,Portability/Deployability,3.539

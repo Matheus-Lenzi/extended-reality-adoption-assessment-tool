@@ -20,7 +20,7 @@ function loadSource() {
 function referenceData() {
   const folder = path.join(__dirname, '..', 'data');
   const pick = (name) => csvRows(path.join(folder, name + '.example.csv'));
-  return { devices: pick('evaluation-devices'), platforms: pick('evaluation-platforms') };
+  return { devices: pick('devices'), platforms: pick('platforms') };
 }
 
 function csvRows(file) {
